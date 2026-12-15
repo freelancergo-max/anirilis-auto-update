@@ -2,6 +2,75 @@
 // Metadata dan tautan sumber saja; tidak mengunduh atau menyimpan video.
 window.ANIRILIS_DATA = [
   {
+    "id": "psyren-episode-8",
+    "title": "Psyren",
+    "episode": 8,
+    "type": "TV",
+    "status": "Ongoing",
+    "subtitle": "SUB INDO",
+    "day": "Senin",
+    "time": "00.23",
+    "genre": [
+      "Anime"
+    ],
+    "rating": 0,
+    "views": 24000,
+    "updated": "16 jam lalu",
+    "studio": "-",
+    "year": 2026,
+    "synopsis": "Informasi Psyren Episode 8. Klik tombol sumber untuk membuka halaman asal.",
+    "accent": "#8b5cf6",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Psyren-Episode-8.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/psyren-episode-8/",
+    "published": "2026-12-14T17:23:52Z"
+  },
+  {
+    "id": "tensei-goblin-dakedo-shitsumon-aru-episode-11",
+    "title": "Tensei Goblin dakedo Shitsumon Aru",
+    "episode": 11,
+    "type": "TV",
+    "status": "Ongoing",
+    "subtitle": "SUB INDO",
+    "day": "Senin",
+    "time": "00.02",
+    "genre": [
+      "Anime"
+    ],
+    "rating": 0,
+    "views": 23000,
+    "updated": "16 jam lalu",
+    "studio": "-",
+    "year": 2026,
+    "synopsis": "Informasi Tensei Goblin dakedo Shitsumon Aru Episode 11. Klik tombol sumber untuk membuka halaman asal.",
+    "accent": "#2563eb",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Tensei-Goblin-dakedo-Shitsumon-Aru-Episode-11.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/tensei-goblin-dakedo-shitsumon-aru-episode-11/",
+    "published": "2026-12-14T17:02:57Z"
+  },
+  {
+    "id": "doumo-suki-na-hito-ni-horegusuri-episode-11",
+    "title": "Doumo Suki na Hito ni Horegusuri",
+    "episode": 11,
+    "type": "TV",
+    "status": "Ongoing",
+    "subtitle": "SUB INDO",
+    "day": "Senin",
+    "time": "23.47",
+    "genre": [
+      "Anime"
+    ],
+    "rating": 0,
+    "views": 22000,
+    "updated": "17 jam lalu",
+    "studio": "-",
+    "year": 2026,
+    "synopsis": "Informasi Doumo Suki na Hito ni Horegusuri Episode 11. Klik tombol sumber untuk membuka halaman asal.",
+    "accent": "#ef4444",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Doumo-Suki-na-Hito-ni-Horegusuri-wo-Irai-sareta-Majo-desu.-Episode-11-1.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/doumo-suki-na-hito-ni-horegusuri-episode-11/",
+    "published": "2026-12-14T16:47:16Z"
+  },
+  {
     "id": "kanata-kara-episode-11",
     "title": "Kanata kara",
     "episode": 11,
@@ -14,14 +83,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 24000,
-    "updated": "12 jam lalu",
+    "views": 21000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Kanata kara Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#8b5cf6",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Kanata-kara-Episode-11.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/kanata-kara-episode-11/",
+    "accent": "#10b981",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Kanata-kara-Episode-11.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/kanata-kara-episode-11/",
     "published": "2026-12-13T19:21:07Z"
   },
   {
@@ -37,14 +106,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 23000,
-    "updated": "13 jam lalu",
+    "views": 20000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Shinja Zero no Megami-sama to Hajimeru Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#2563eb",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku-Episode-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/shinja-zero-no-megami-sama-to-hajimeru-episode-10/",
+    "accent": "#f59e0b",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku-Episode-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/shinja-zero-no-megami-sama-to-hajimeru-episode-10/",
     "published": "2026-12-13T17:57:36Z"
   },
   {
@@ -60,14 +129,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 22000,
-    "updated": "14 jam lalu",
+    "views": 19000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Dragon Ball Super: Beerus Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ef4444",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/dragon-ball-super-beerus-episode-10/",
+    "accent": "#ec4899",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/dragon-ball-super-beerus-episode-10/",
     "published": "2026-12-13T17:43:47Z"
   },
   {
@@ -83,14 +152,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 21000,
-    "updated": "14 jam lalu",
+    "views": 18000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Tensei Kizoku Kantei Skill de Nariagaru Season 3 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#10b981",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-11.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/tensei-kizoku-kantei-skill-de-nariagaru-season-3-episode-12-end/",
+    "accent": "#06b6d4",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/web-1-11.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/tensei-kizoku-kantei-skill-de-nariagaru-season-3-episode-12-end/",
     "published": "2026-12-13T17:13:59Z"
   },
   {
@@ -106,14 +175,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 20000,
-    "updated": "14 jam lalu",
+    "views": 17000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Tank Chair Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#f59e0b",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/tank-chair-episode-11/",
+    "accent": "#a855f7",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/web-1-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/tank-chair-episode-11/",
     "published": "2026-12-13T17:12:41Z"
   },
   {
@@ -129,14 +198,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 19000,
-    "updated": "15 jam lalu",
+    "views": 16000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Yowaki Max Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ec4899",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-2-8.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/yowaki-max-episode-11/",
+    "accent": "#8b5cf6",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-2-8.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/yowaki-max-episode-11/",
     "published": "2026-12-13T16:33:14Z"
   },
   {
@@ -152,14 +221,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 18000,
-    "updated": "15 jam lalu",
+    "views": 15000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Overgeared Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#06b6d4",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-13.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/overgeared-episode-12-end/",
+    "accent": "#2563eb",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-13.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/overgeared-episode-12-end/",
     "published": "2026-12-13T16:00:56Z"
   },
   {
@@ -175,14 +244,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 17000,
-    "updated": "19 jam lalu",
+    "views": 14000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Diamond no Ace Act II Season 2 Cour 2 Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#a855f7",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-2-7.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/diamond-no-ace-act-ii-season-2-cour-2-episode-10/",
+    "accent": "#ef4444",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-2-7.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/diamond-no-ace-act-ii-season-2-cour-2-episode-10/",
     "published": "2026-12-13T12:24:39Z"
   },
   {
@@ -198,14 +267,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 16000,
-    "updated": "21 jam lalu",
+    "views": 13000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Ao Ashi S2 Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#8b5cf6",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-12.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/ao-ashi-s2-episode-11/",
+    "accent": "#10b981",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-12.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/ao-ashi-s2-episode-11/",
     "published": "2026-12-13T10:48:24Z"
   },
   {
@@ -221,14 +290,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 15000,
-    "updated": "21 jam lalu",
+    "views": 12000,
+    "updated": "1 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Mission: Yozakura Family Season 2 Part 2 Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#2563eb",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/mission-yozakura-family-season-2-part-2-episode-10/",
+    "accent": "#f59e0b",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/mission-yozakura-family-season-2-part-2-episode-10/",
     "published": "2026-12-13T10:27:13Z"
   },
   {
@@ -244,14 +313,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 14000,
-    "updated": "22 jam lalu",
+    "views": 11000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Ao no Hako Season 2 Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ef4444",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/ao-no-hako-season-2-episode-10/",
+    "accent": "#ec4899",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/ao-no-hako-season-2-episode-10/",
     "published": "2026-12-13T09:05:00Z"
   },
   {
@@ -267,14 +336,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 13000,
-    "updated": "1 hari lalu",
+    "views": 10000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Magical★Explorer Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#10b981",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-9.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/magical%e2%98%85explorer-episode-12/",
+    "accent": "#06b6d4",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/web-1-9.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/magical%e2%98%85explorer-episode-12/",
     "published": "2026-12-12T19:26:38Z"
   },
   {
@@ -290,14 +359,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 12000,
-    "updated": "1 hari lalu",
+    "views": 9000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Kashita Maryoku Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#f59e0b",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-6-1.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/kashita-maryoku-episode-11/",
+    "accent": "#a855f7",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-6-1.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/kashita-maryoku-episode-11/",
     "published": "2026-12-12T19:22:53Z"
   },
   {
@@ -313,14 +382,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 11000,
-    "updated": "1 hari lalu",
+    "views": 8000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi #Zombie Sagashitemasu Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ec4899",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/zombie-sagashitemasu-episode-10/",
+    "accent": "#8b5cf6",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/zombie-sagashitemasu-episode-10/",
     "published": "2026-12-12T17:39:09Z"
   },
   {
@@ -336,14 +405,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 10000,
-    "updated": "1 hari lalu",
+    "views": 7000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Romelia Senki Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#06b6d4",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-4-4.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/romelia-senki-episode-11/",
+    "accent": "#2563eb",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-4-4.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/romelia-senki-episode-11/",
     "published": "2026-12-12T16:44:04Z"
   },
   {
@@ -359,14 +428,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 9000,
-    "updated": "1 hari lalu",
+    "views": 6000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Yasei no Last Boss ga Arawareta! S2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#a855f7",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-2-6.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/yasei-no-last-boss-ga-arawareta-s2-episode-12-end/",
+    "accent": "#ef4444",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-2-6.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/yasei-no-last-boss-ga-arawareta-s2-episode-12-end/",
     "published": "2026-12-12T16:17:44Z"
   },
   {
@@ -382,14 +451,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 8000,
-    "updated": "1 hari lalu",
+    "views": 5000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Black Clover Season 2 Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#8b5cf6",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Black-Clover-Season-2-Episode-11-v2.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/black-clover-season-2-episode-11/",
+    "accent": "#10b981",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Black-Clover-Season-2-Episode-11-v2.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/black-clover-season-2-episode-11/",
     "published": "2026-12-12T16:04:10Z"
   },
   {
@@ -405,14 +474,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 7000,
-    "updated": "1 hari lalu",
+    "views": 4000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Tensei shita Daiseijo wa Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#2563eb",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Tensei-shita-Daiseijo-wa-Seijo-de-Aru-Koto-wo-Hitakakusu-Episode-12.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/tensei-shita-daiseijo-wa-episode-12/",
+    "accent": "#f59e0b",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Tensei-shita-Daiseijo-wa-Seijo-de-Aru-Koto-wo-Hitakakusu-Episode-12.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/tensei-shita-daiseijo-wa-episode-12/",
     "published": "2026-12-12T14:50:22Z"
   },
   {
@@ -428,14 +497,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 6000,
-    "updated": "1 hari lalu",
+    "views": 3000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Shuiro no Kamen Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ef4444",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-11.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/shuiro-no-kamen-episode-10/",
+    "accent": "#ec4899",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-11.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/shuiro-no-kamen-episode-10/",
     "published": "2026-12-12T12:02:36Z"
   },
   {
@@ -451,14 +520,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 5000,
-    "updated": "2 hari lalu",
+    "views": 2000,
+    "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Tokyo Revengers S4 Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#10b981",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/tokyo-revengers-s4-episode-11/",
+    "accent": "#06b6d4",
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/image-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/tokyo-revengers-s4-episode-11/",
     "published": "2026-12-11T18:29:48Z"
   },
   {
@@ -474,83 +543,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 4000,
-    "updated": "2 hari lalu",
-    "studio": "-",
-    "year": 2026,
-    "synopsis": "Informasi Hotaru no Yomeiri Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#f59e0b",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-10.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/hotaru-no-yomeiri-episode-10/",
-    "published": "2026-12-11T17:54:04Z"
-  },
-  {
-    "id": "tougen-anki-nikko-kegon-no-taki-hen-episode-11",
-    "title": "Tougen Anki: Nikko Kegon no Taki-hen",
-    "episode": 11,
-    "type": "TV",
-    "status": "Ongoing",
-    "subtitle": "SUB INDO",
-    "day": "Jumat",
-    "time": "00.41",
-    "genre": [
-      "Anime"
-    ],
-    "rating": 0,
-    "views": 3000,
-    "updated": "2 hari lalu",
-    "studio": "-",
-    "year": 2026,
-    "synopsis": "Informasi Tougen Anki: Nikko Kegon no Taki-hen Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ec4899",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/Tougen-Anki-Nikko-Kegon-no-Taki-hen-Episode-11.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/tougen-anki-nikko-kegon-no-taki-hen-episode-11/",
-    "published": "2026-12-11T17:41:06Z"
-  },
-  {
-    "id": "kusuriya-no-hitorigoto-season-3-episode-11",
-    "title": "Kusuriya no Hitorigoto Season 3",
-    "episode": 11,
-    "type": "TV",
-    "status": "Ongoing",
-    "subtitle": "SUB INDO",
-    "day": "Jumat",
-    "time": "23.41",
-    "genre": [
-      "Anime"
-    ],
-    "rating": 0,
-    "views": 2000,
-    "updated": "2 hari lalu",
-    "studio": "-",
-    "year": 2026,
-    "synopsis": "Informasi Kusuriya no Hitorigoto Season 3 Episode 11. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#06b6d4",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/web-1-8.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/kusuriya-no-hitorigoto-season-3-episode-11/",
-    "published": "2026-12-11T16:41:10Z"
-  },
-  {
-    "id": "hyouken-no-majutsushi-ga-sekai-wo-suberu-s2-episode-10",
-    "title": "Hyouken no Majutsushi ga Sekai wo Suberu S2",
-    "episode": 10,
-    "type": "TV",
-    "status": "Ongoing",
-    "subtitle": "SUB INDO",
-    "day": "Kamis",
-    "time": "01.25",
-    "genre": [
-      "Anime"
-    ],
-    "rating": 0,
     "views": 1000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
-    "synopsis": "Informasi Hyouken no Majutsushi ga Sekai wo Suberu S2 Episode 10. Klik tombol sumber untuk membuka halaman asal.",
+    "synopsis": "Informasi Hotaru no Yomeiri Episode 10. Klik tombol sumber untuk membuka halaman asal.",
     "accent": "#a855f7",
-    "poster": "https://v2.samehadaku.how/wp-content/uploads/2026/12/image-4-3.jpg",
-    "sourceUrl": "https://v2.samehadaku.how/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2-episode-10/",
-    "published": "2026-12-10T18:25:24Z"
+    "poster": "https://v1.samehadaku.si/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-10.jpg",
+    "sourceUrl": "https://v1.samehadaku.si/hotaru-no-yomeiri-episode-10/",
+    "published": "2026-12-11T17:54:04Z"
   }
 ];
