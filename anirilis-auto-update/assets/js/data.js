@@ -38,7 +38,7 @@ window.ANIRILIS_DATA = [
     ],
     "rating": 0,
     "views": 23000,
-    "updated": "1 hari lalu",
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Diamond no Ace Act II Season 2 Cour 2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
