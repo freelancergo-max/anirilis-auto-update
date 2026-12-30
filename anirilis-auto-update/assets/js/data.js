@@ -2,6 +2,52 @@
 // Metadata dan tautan sumber saja; tidak mengunduh atau menyimpan video.
 window.ANIRILIS_DATA = [
   {
+    "id": "majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-episode-1",
+    "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf",
+    "episode": 1,
+    "type": "TV",
+    "status": "Ongoing",
+    "subtitle": "SUB INDO",
+    "day": "Rabu",
+    "time": "01.53",
+    "genre": [
+      "Anime"
+    ],
+    "rating": 0,
+    "views": 24000,
+    "updated": "4 jam lalu",
+    "studio": "-",
+    "year": 2026,
+    "synopsis": "Informasi Majutsu wo Kiwamete Tabi ni Deta Tensei Elf Episode 1. Klik tombol sumber untuk membuka halaman asal.",
+    "accent": "#8b5cf6",
+    "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Majutsu-wo-Kiwamete-Tabi-ni-Deta-Tensei-Elf-Episode-1.jpg",
+    "sourceUrl": "https://samehadaku.casa/majutsu-wo-kiwamete-tabi-ni-deta-tensei-elf-episode-1/",
+    "published": "2026-12-30T18:53:54Z"
+  },
+  {
+    "id": "tantei-wa-mou-shindeiru-s2-episode-13",
+    "title": "Tantei wa Mou, Shindeiru S2",
+    "episode": 13,
+    "type": "TV",
+    "status": "Ongoing",
+    "subtitle": "SUB INDO",
+    "day": "Rabu",
+    "time": "22.42",
+    "genre": [
+      "Anime"
+    ],
+    "rating": 0,
+    "views": 23000,
+    "updated": "7 jam lalu",
+    "studio": "-",
+    "year": 2026,
+    "synopsis": "Informasi Tantei wa Mou, Shindeiru S2 Episode 13. Klik tombol sumber untuk membuka halaman asal.",
+    "accent": "#2563eb",
+    "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/image-22.jpg",
+    "sourceUrl": "https://samehadaku.casa/tantei-wa-mou-shindeiru-s2-episode-13-end/",
+    "published": "2026-12-30T15:42:26Z"
+  },
+  {
     "id": "monster-strike-mera-death-episode-1",
     "title": "Monster Strike: Mera×Death",
     "episode": 1,
@@ -14,12 +60,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 24000,
-    "updated": "5 jam lalu",
+    "views": 22000,
+    "updated": "14 jam lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Monster Strike: Mera×Death Episode 1. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#8b5cf6",
+    "accent": "#ef4444",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-14.jpg",
     "sourceUrl": "https://samehadaku.casa/monster-strike-meraxdeath-episode-1-2/",
     "published": "2026-12-30T08:52:49Z"
@@ -37,12 +83,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 23000,
-    "updated": "1 hari lalu",
+    "views": 21000,
+    "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Psyren Episode 10. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#2563eb",
+    "accent": "#10b981",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Psyren-Episode-10-END.jpg",
     "sourceUrl": "https://samehadaku.casa/psyren-episode-10-end/",
     "published": "2026-12-28T15:36:27Z"
@@ -60,12 +106,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 22000,
+    "views": 20000,
     "updated": "2 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Diamond no Ace Act II Season 2 Cour 2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ef4444",
+    "accent": "#f59e0b",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/image-21.jpg",
     "sourceUrl": "https://samehadaku.casa/diamond-no-ace-act-ii-season-2-cour-2-episode-12-end/",
     "published": "2026-12-28T01:21:25Z"
@@ -83,12 +129,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 21000,
-    "updated": "2 hari lalu",
+    "views": 19000,
+    "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Dragon Ball Super: Beerus Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#10b981",
+    "accent": "#ec4899",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Dragon-Ball-Super-Beerus-Episode-12.jpg",
     "sourceUrl": "https://samehadaku.casa/dragon-ball-super-beerus-episode-12/",
     "published": "2026-12-27T17:22:59Z"
@@ -106,12 +152,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 20000,
-    "updated": "2 hari lalu",
+    "views": 18000,
+    "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Shinja Zero no Megami-sama to Hajimeru Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#f59e0b",
+    "accent": "#06b6d4",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Shinja-Zero-no-Megami-sama-to-Hajimeru-Isekai-Kouryaku-Episode-12-END.jpg",
     "sourceUrl": "https://samehadaku.casa/shinja-zero-no-megami-sama-to-hajimeru-episode-12-end/",
     "published": "2026-12-27T16:48:58Z"
@@ -129,12 +175,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 19000,
+    "views": 17000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Spirit Circle Episode 7. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ec4899",
+    "accent": "#a855f7",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-7-ok.jpg",
     "sourceUrl": "https://samehadaku.casa/spirit-circle-episode-7/",
     "published": "2026-12-27T14:21:00Z"
@@ -152,12 +198,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 18000,
+    "views": 16000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Spirit Circle Episode 6. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#06b6d4",
+    "accent": "#8b5cf6",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-6ok-copy.jpg",
     "sourceUrl": "https://samehadaku.casa/spirit-circle-episode-6/",
     "published": "2026-12-27T14:09:01Z"
@@ -175,12 +221,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 17000,
+    "views": 15000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Spirit Circle Episode 5. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#a855f7",
+    "accent": "#2563eb",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-6-copy.jpg",
     "sourceUrl": "https://samehadaku.casa/spirit-circle-episode-5/",
     "published": "2026-12-27T14:01:53Z"
@@ -198,12 +244,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 16000,
+    "views": 14000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Spirit Circle Episode 4. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#8b5cf6",
+    "accent": "#ef4444",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-4-copy.jpg",
     "sourceUrl": "https://samehadaku.casa/spirit-circle-episode-4/",
     "published": "2026-12-27T13:54:35Z"
@@ -221,12 +267,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 15000,
+    "views": 13000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Spirit Circle Episode 3. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#2563eb",
+    "accent": "#10b981",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/sc-3-copy.jpg",
     "sourceUrl": "https://samehadaku.casa/spirit-circle-episode-3/",
     "published": "2026-12-27T13:40:11Z"
@@ -244,12 +290,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 14000,
+    "views": 12000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Spirit Circle Episode 2. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ef4444",
+    "accent": "#f59e0b",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/sc3.png",
     "sourceUrl": "https://samehadaku.casa/spirit-circle-episode-2/",
     "published": "2026-12-27T13:20:14Z"
@@ -267,12 +313,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 13000,
+    "views": 11000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Spirit Circle Episode 1. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#10b981",
+    "accent": "#ec4899",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Screenshot-2026-12-27-200605.png",
     "sourceUrl": "https://samehadaku.casa/spirit-circle-episode-1/",
     "published": "2026-12-27T13:06:25Z"
@@ -290,12 +336,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 12000,
+    "views": 10000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Mission: Yozakura Family Season 2 Part 2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#f59e0b",
+    "accent": "#06b6d4",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Mission-Yozakura-Family-Season-2-Part-2-Episode-12-END.jpg",
     "sourceUrl": "https://samehadaku.casa/mission-yozakura-family-season-2-part-2-episode-12-end/",
     "published": "2026-12-27T10:38:51Z"
@@ -313,12 +359,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 11000,
+    "views": 9000,
     "updated": "3 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Ao no Hako Season 2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ec4899",
+    "accent": "#a855f7",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Ao-no-Hako-Season-2-Episode-12-END.jpg",
     "sourceUrl": "https://samehadaku.casa/ao-no-hako-season-2-episode-12-end/",
     "published": "2026-12-27T09:53:05Z"
@@ -336,12 +382,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 10000,
-    "updated": "3 hari lalu",
+    "views": 8000,
+    "updated": "4 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi #Zombie Sagashitemasu Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#06b6d4",
+    "accent": "#8b5cf6",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Zombie-Sagashitemasu-Episode-12-END.jpg",
     "sourceUrl": "https://samehadaku.casa/zombie-sagashitemasu-episode-12-end/",
     "published": "2026-12-26T17:44:20Z"
@@ -359,12 +405,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 9000,
-    "updated": "3 hari lalu",
+    "views": 7000,
+    "updated": "4 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Black Clover Season 2 Episode 13. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#a855f7",
+    "accent": "#2563eb",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Black-Clover-Season-2-Episode-13-END.jpg",
     "sourceUrl": "https://samehadaku.casa/black-clover-season-2-episode-13-end/",
     "published": "2026-12-26T16:13:56Z"
@@ -382,12 +428,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 8000,
+    "views": 6000,
     "updated": "4 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Shuiro no Kamen Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#8b5cf6",
+    "accent": "#ef4444",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/image-4-8.jpg",
     "sourceUrl": "https://samehadaku.casa/shuiro-no-kamen-episode-12-end/",
     "published": "2026-12-26T13:11:48Z"
@@ -405,12 +451,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 7000,
-    "updated": "4 hari lalu",
+    "views": 5000,
+    "updated": "5 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Tokyo Revengers S4 Episode 13. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#2563eb",
+    "accent": "#10b981",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/image-2-13.jpg",
     "sourceUrl": "https://samehadaku.casa/tokyo-revengers-s4-episode-13-end/",
     "published": "2026-12-25T18:38:47Z"
@@ -428,12 +474,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 6000,
-    "updated": "4 hari lalu",
+    "views": 4000,
+    "updated": "5 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Hotaru no Yomeiri Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ef4444",
+    "accent": "#f59e0b",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Hotaru-no-Yomeiri-Episode-12-END.jpg",
     "sourceUrl": "https://samehadaku.casa/hotaru-no-yomeiri-episode-12-end/",
     "published": "2026-12-25T17:05:25Z"
@@ -451,12 +497,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 5000,
-    "updated": "5 hari lalu",
+    "views": 3000,
+    "updated": "6 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Hyouken no Majutsushi ga Sekai wo Suberu S2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#10b981",
+    "accent": "#ec4899",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/image-20.jpg",
     "sourceUrl": "https://samehadaku.casa/hyouken-no-majutsushi-ga-sekai-wo-suberu-s2-episode-12-end/",
     "published": "2026-12-24T19:20:15Z"
@@ -474,12 +520,12 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 4000,
-    "updated": "5 hari lalu",
+    "views": 2000,
+    "updated": "6 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Tsuihou sareta Tensei Juukishi wa Game Episode 26. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#f59e0b",
+    "accent": "#06b6d4",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Tsuihou-sareta-Tensei-Juukishi-wa-Game-Episode-26-END.jpg",
     "sourceUrl": "https://samehadaku.casa/tsuihou-sareta-tensei-juukishi-wa-game-episode-26-end/",
     "published": "2026-12-24T17:43:58Z"
@@ -497,60 +543,14 @@ window.ANIRILIS_DATA = [
       "Anime"
     ],
     "rating": 0,
-    "views": 3000,
-    "updated": "6 hari lalu",
+    "views": 1000,
+    "updated": "7 hari lalu",
     "studio": "-",
     "year": 2026,
     "synopsis": "Informasi Kikansha no Mahou wa Tokubetsu desu Season 2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#ec4899",
+    "accent": "#a855f7",
     "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Kikansha-no-Mahou-wa-Tokubetsu-desu-Season-2-Episode-12-END.jpg",
     "sourceUrl": "https://samehadaku.casa/kikansha-no-mahou-wa-tokubetsu-desu-season-2-episode-12-end/",
     "published": "2026-12-23T18:45:59Z"
-  },
-  {
-    "id": "shin-tennis-no-oujisama-kesshou-member-ketteisen-episode-13",
-    "title": "Shin Tennis no Oujisama Kesshou Member Ketteisen",
-    "episode": 13,
-    "type": "TV",
-    "status": "Ongoing",
-    "subtitle": "SUB INDO",
-    "day": "Rabu",
-    "time": "00.02",
-    "genre": [
-      "Anime"
-    ],
-    "rating": 0,
-    "views": 2000,
-    "updated": "6 hari lalu",
-    "studio": "-",
-    "year": 2026,
-    "synopsis": "Informasi Shin Tennis no Oujisama Kesshou Member Ketteisen Episode 13. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#06b6d4",
-    "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Shin-Tennis-no-Oujisama-Kesshou-Member-Ketteisen-Episode-13-END.jpg",
-    "sourceUrl": "https://samehadaku.casa/shin-tennis-no-oujisama-kesshou-member-ketteisen-episode-13-end/",
-    "published": "2026-12-23T17:02:33Z"
-  },
-  {
-    "id": "sasaki-to-pii-chan-season-2-episode-12",
-    "title": "Sasaki to Pii-chan Season 2",
-    "episode": 12,
-    "type": "TV",
-    "status": "Ongoing",
-    "subtitle": "SUB INDO",
-    "day": "Rabu",
-    "time": "22.56",
-    "genre": [
-      "Anime"
-    ],
-    "rating": 0,
-    "views": 1000,
-    "updated": "6 hari lalu",
-    "studio": "-",
-    "year": 2026,
-    "synopsis": "Informasi Sasaki to Pii-chan Season 2 Episode 12. Klik tombol sumber untuk membuka halaman asal.",
-    "accent": "#a855f7",
-    "poster": "https://samehadaku.casa/wp-content/uploads/2026/12/Sasaki-to-Pii-chan-Season-2-Episode-12-END.jpg",
-    "sourceUrl": "https://samehadaku.casa/sasaki-to-pii-chan-season-2-episode-12-end/",
-    "published": "2026-12-23T15:56:10Z"
   }
 ];
